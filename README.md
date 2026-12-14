@@ -14,9 +14,11 @@ together with its transcript editor **noScribeEdit**.
 ## Install
 
 ```sh
-brew tap mknudsen/noscribe https://github.com/mknudsen/noscribe-cask
+brew tap mknudsen/noscribe
 brew install --cask noscribe
 ```
+
+Or in one step: `brew install --cask mknudsen/noscribe/noscribe`.
 
 This installs both `noScribe.app` and `noScribeEdit.app` into `/Applications`.
 noScribe expects the editor at `/Applications/noScribeEdit.app`, so don't move
