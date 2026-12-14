@@ -14,7 +14,7 @@ together with its transcript editor **noScribeEdit**.
 ## Install
 
 ```sh
-brew tap <github-user>/noscribe https://github.com/<github-user>/noscribe-cask
+brew tap mknudsen/noscribe https://github.com/mknudsen/noscribe-cask
 brew install --cask noscribe
 ```
 
