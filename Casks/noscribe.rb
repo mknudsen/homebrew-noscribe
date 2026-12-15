@@ -2,8 +2,7 @@ cask "noscribe" do
   version "0.8"
   sha256 "9a8994106a963131627cea4ac5aee96bb36d1b0be0390ab627eb9c81b5adcd6a"
 
-  url "https://drive.switch.ch/index.php/s/otF4MedAW6ymY4R/download?path=%2F&files=noScribe_#{version}_macOS_arm64.dmg",
-      verified: "drive.switch.ch/index.php/s/otF4MedAW6ymY4R/"
+  url "https://drive.switch.ch/index.php/s/otF4MedAW6ymY4R/download?path=%2F&files=noScribe_#{version}_macOS_arm64.dmg"
   name "noScribe"
   name "noScribeEdit"
   desc "AI-based audio transcription for qualitative research, with transcript editor"
